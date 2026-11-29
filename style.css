@@ -565,6 +565,12 @@ main, section, .sec {
   color: var(--paper);
 }
 
+.roster tbody tr:hover .grade-badge {
+  background-color: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.3);
+  color: var(--paper);
+}
+
 .roster .is-captain td:nth-child(3) {
   color: var(--signal);
   font-weight: 700;
@@ -1392,6 +1398,37 @@ main, section, .sec {
   background-color: rgba(232, 227, 212, 0.07);
 }
 
+[data-theme="dark"] .bar-brand img {
+  filter: brightness(0) invert(1);
+}
+
+[data-theme="dark"] .projects {
+  background-color: #0d0d0b;
+  color: #e8e3d4;
+  --rule: rgba(232, 227, 212, 0.18);
+  --mute: #6a6460;
+}
+
+[data-theme="dark"] .projects .sheet {
+  border-top-color: rgba(232, 227, 212, 0.15);
+}
+
+[data-theme="dark"] .wordmark .ch.is-x {
+  fill: var(--signal) !important;
+}
+
+[data-theme="dark"] .foot {
+  background-color: #0a0a09;
+}
+
+[data-theme="dark"] .foot-row {
+  background-color: #0a0a09;
+}
+
+[data-theme="dark"] .foot-mark img {
+  filter: brightness(0) invert(0.35);
+}
+
 /* ============================================================
    THEME TOGGLE BUTTON (sürmeli / toggle switch)
    ============================================================ */
@@ -1403,6 +1440,11 @@ main, section, .sec {
   padding: 0;
   cursor: pointer;
   flex-shrink: 0;
+  outline: none !important;
+}
+
+.theme-toggle:focus-visible {
+  outline: none !important;
 }
 
 .theme-toggle-track {
