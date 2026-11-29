@@ -99,7 +99,7 @@ var teamData = [
     name: 'Can Tuğrul Öztürk',
     role: '3D & CNC',
     dept: '3D Tasarım, CNC',
-    grade: '11. Sınıf',
+    grade: '10. Sınıf',
     linkedin: null,
     github: null
   }
