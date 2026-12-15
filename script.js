@@ -87,18 +87,9 @@ var teamData = [
   },
   {
     no: '05',
-    name: 'Ahmet Efe Kurulay',
-    role: 'Elektrik-Elektronik',
-    dept: 'Elektrik-Elektronik, Tasarım',
-    grade: '11. Sınıf',
-    linkedin: 'https://linkedin.com/in/ahmet-efe-kurulay-461180441',
-    github: 'https://github.com/tetranitroachmetes'
-  },
-  {
-    no: '06',
     name: 'Can Tuğrul Öztürk',
-    role: '3D & CNC',
-    dept: '3D Tasarım, CNC',
+    role: 'Elektrik-Elektronik, 3D & CNC',
+    dept: 'Elektrik-Elektronik, 3D Tasarım, CNC',
     grade: '10. Sınıf',
     linkedin: null,
     github: null
